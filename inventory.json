@@ -1,7 +1,7 @@
 {
   "dealership": "Brian Jessel Bmw",
-  "generated_at": "2026-11-18T22:27:33",
-  "vehicle_count": 623,
+  "generated_at": "2026-12-10T09:34:33",
+  "vehicle_count": 607,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -2648,17 +2648,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Coupe M240i xDrive",
-      "vin": "3MW53CM05T8G46795",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/420d8cd10826.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "2 Series",
-      "condition": "new",
-      "price": 75900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW 2 Series Coupe 230i xDrive",
       "vin": "3MW33CM06T8G50216",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/482f0d049ba5.html",
@@ -2667,28 +2656,6 @@
       "model": "2 Series",
       "condition": "new",
       "price": 58900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW 2 Series Coupe M240i xDrive",
-      "vin": "3MW53CM01T8G57213",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/32eaba9d4b9a.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "2 Series",
-      "condition": "new",
-      "price": 75000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW 2 Series Coupe M240i xDrive",
-      "vin": "3MW53CM0XT8G59168",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/8aedf43728d4.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "2 Series",
-      "condition": "new",
-      "price": 70600.0,
       "price_currency": "CAD"
     },
     {
@@ -2703,18 +2670,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
-      "vin": "WBA23GG09T7V11522",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/f4c35767f84b.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "2 Series",
-      "condition": "new",
-      "price": 49900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG07T7V22678",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/26068027dda2.html",
       "year": 2026,
@@ -2725,7 +2681,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG02T7V20272",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5b1a2791d1ce.html",
       "year": 2026,
@@ -2736,7 +2692,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG08T7V78922",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/4ed025ee8156.html",
       "year": 2026,
@@ -2747,7 +2703,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG03T7V83641",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/36e59b925ca2.html",
       "year": 2026,
@@ -2758,7 +2714,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG07T7V99387",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/295344175849.html",
       "year": 2026,
@@ -2769,7 +2725,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG00T7W03957",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/029190b908ef.html",
       "year": 2026,
@@ -2780,7 +2736,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG0XT7W35430",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/c0c46a81bf10.html",
       "year": 2026,
@@ -2791,7 +2747,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG01T7W46378",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/3ea2b34eefe7.html",
       "year": 2026,
@@ -2802,7 +2758,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 2 Series Gran Coupe 228 xDrive",
+      "name": "2026 BMW 2 Series Gran Coupe 228i xDrive",
       "vin": "WBA23GG0XT7W40353",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/c91afd895e1b.html",
       "year": 2026,
@@ -2824,62 +2780,51 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 3 Series Sedan 330i xDrive",
+      "name": "2026 BMW 3 Series Sedan 330i",
       "vin": "3MW89CW07T8G19235",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/50e88b4f5eb3.html",
       "year": 2026,
       "make": "BMW",
       "model": "3 Series",
       "condition": "new",
-      "price": 54812.0,
+      "price": 49812.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 3 Series Sedan 330i xDrive",
+      "name": "2026 BMW 3 Series Sedan 330i",
       "vin": "3MW89CW07T8G25553",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/be1d8d49f6aa.html",
       "year": 2026,
       "make": "BMW",
       "model": "3 Series",
       "condition": "new",
-      "price": 60612.0,
+      "price": 60000.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 3 Series Sedan 330i xDrive",
+      "name": "2026 BMW 3 Series Sedan 330i",
       "vin": "3MW89CW01T8G25497",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/31dd5be91d1b.html",
       "year": 2026,
       "make": "BMW",
       "model": "3 Series",
       "condition": "new",
-      "price": 61162.0,
+      "price": 59800.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 3 Series Sedan 330i xDrive",
-      "vin": "3MW89CW01T8G25550",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/a6929b4406df.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "3 Series",
-      "condition": "new",
-      "price": 56512.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW 3 Series Sedan 330i xDrive",
+      "name": "2026 BMW 3 Series Sedan 330i",
       "vin": "3MW89CW01T8G25614",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/f7316c5d8b65.html",
       "year": 2026,
       "make": "BMW",
       "model": "3 Series",
       "condition": "new",
-      "price": 60612.0,
+      "price": 60000.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 3 Series Sedan 330i xDrive",
+      "name": "2026 BMW 3 Series Sedan 330i",
       "vin": "3MW89CW06T8G25480",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/72f2a75e8b50.html",
       "year": 2026,
@@ -2890,7 +2835,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW 3 Series Sedan 330i xDrive",
+      "name": "2026 BMW 3 Series Sedan 330i",
       "vin": "3MW89CW02T8G32829",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/d4cdb3293dfa.html",
       "year": 2026,
@@ -2979,17 +2924,6 @@
     },
     {
       "name": "2026 BMW 3 Series Sedan 330i",
-      "vin": "3MW89CW04T8G44559",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/408f2e786494.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "3 Series",
-      "condition": "new",
-      "price": 64250.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW 3 Series Sedan 330i",
       "vin": "3MW89CW03T8G43760",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/4bf8e49e2877.html",
       "year": 2026,
@@ -3041,17 +2975,6 @@
       "model": "3 Series",
       "condition": "new",
       "price": 63550.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW 3 Series Sedan 330i",
-      "vin": "3MW89CW08T8G80996",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/96ab7b99b298.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "3 Series",
-      "condition": "new",
-      "price": 64600.0,
       "price_currency": "CAD"
     },
     {
@@ -3242,6 +3165,61 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 BMW 3 Series Sedan M340i",
+      "vin": "WBA63FT01TFX52966",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/38aa4a9e605d.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "new",
+      "price": 83250.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW 3 Series Sedan M340i",
+      "vin": "WBA63FT03TFX51821",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/c1679577aefe.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "new",
+      "price": 83250.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW 3 Series Sedan M340i",
+      "vin": "WBA63FT01TFX51526",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/1b2794854b81.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "new",
+      "price": 82650.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW 3 Series Sedan M340i",
+      "vin": "WBA63FT09TFX51855",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2aea149749c6.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "new",
+      "price": 82650.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW 3 Series Sedan M340i",
+      "vin": "WBA63FT01TFX51249",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2a7fbd22f354.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "new",
+      "price": 85650.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 BMW 4 Series Gran Coupe 430i xDrive Gran Coupe",
       "vin": "WBA33FB00TFW29860",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/65268831f8de.html",
@@ -3396,6 +3374,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 BMW 4 Series Gran Coupe M440i xDrive Gran Coupe",
+      "vin": "WBA63FB08TFW55605",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/3a42fdf503b5.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "4 Series",
+      "condition": "new",
+      "price": 83850.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 BMW 5 Series Sedan 540i xDrive",
       "vin": "WBA63FJ0XTCX49228",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/d3ff710db62d.html",
@@ -3474,17 +3463,6 @@
     },
     {
       "name": "2026 BMW i4 eDrive40",
-      "vin": "WBY63HD03TFW64173",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/b2582bc57375.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "new",
-      "price": 78590.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW i4 eDrive40",
       "vin": "WBY63HD08TFW64279",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/74c8bcd554bc.html",
       "year": 2026,
@@ -3492,17 +3470,6 @@
       "model": "i4",
       "condition": "new",
       "price": 76790.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW i4 xDrive40",
-      "vin": "WBY43HD0XTFW70799",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/e669c213f951.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "new",
-      "price": 79250.0,
       "price_currency": "CAD"
     },
     {
@@ -3814,17 +3781,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW i4 eDrive40",
-      "vin": "WBY63HD0XTFW91127",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/245873cae8cc.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "new",
-      "price": 77390.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW i4 xDrive40",
       "vin": "WBY43HD09TFW97881",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/af2efbc9fac0.html",
@@ -3839,17 +3795,6 @@
       "name": "2026 BMW i4 xDrive40",
       "vin": "WBY43HD01TFX04581",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6c92fd382d99.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "new",
-      "price": 83550.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW i4 xDrive40",
-      "vin": "WBY43HD06TFX03877",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/dad5d732d5ed.html",
       "year": 2026,
       "make": "BMW",
       "model": "i4",
@@ -3925,28 +3870,6 @@
     },
     {
       "name": "2026 BMW i4 xDrive40",
-      "vin": "WBY43HD06TFX23756",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6a5f02cef4cf.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "new",
-      "price": 84500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW i4 xDrive40",
-      "vin": "WBY43HD09TFX36940",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/634b471d73cb.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "new",
-      "price": 74350.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW i4 xDrive40",
       "vin": "WBY43HD05TFX36773",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5c800a88ad55.html",
       "year": 2026,
@@ -4001,17 +3924,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW iX M70 xDrive",
-      "vin": "WB563CF05TCY86423",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6b9a1e1c6c57.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "iX",
-      "condition": "new",
-      "price": 141300.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW iX xDrive60",
       "vin": "WB553CF05TCY86420",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/b9153488b82f.html",
@@ -4020,17 +3932,6 @@
       "model": "iX",
       "condition": "new",
       "price": 98200.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW iX xDrive60",
-      "vin": "WB553CF08TCY62192",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/3951c3ecf4f6.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "iX",
-      "condition": "new",
-      "price": 116100.0,
       "price_currency": "CAD"
     },
     {
@@ -4053,17 +3954,6 @@
       "model": "M2 Coupe",
       "condition": "new",
       "price": 92800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 M35i xDrive",
-      "vin": "WBX13EF04T5588284",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/311eca40744e.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 61912.0,
       "price_currency": "CAD"
     },
     {
@@ -4097,17 +3987,6 @@
       "model": "X1",
       "condition": "new",
       "price": 57300.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 M35i xDrive",
-      "vin": "WBX13EF09T5624227",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/60f67508f0f5.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 68700.0,
       "price_currency": "CAD"
     },
     {
@@ -4155,28 +4034,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF09T5653530",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5807607429e9.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 61400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF09T5653348",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/a2cf1a12237b.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 60900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW X1 M35i xDrive",
       "vin": "WBX13EF01T5653222",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/a11887ff4f6e.html",
@@ -4196,17 +4053,6 @@
       "model": "X1",
       "condition": "new",
       "price": 58400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF01T5670788",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/0b8a2396e0b5.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 56700.0,
       "price_currency": "CAD"
     },
     {
@@ -4233,17 +4079,6 @@
     },
     {
       "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF00T5669437",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/7021abb23b45.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 55800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
       "vin": "WBX73EF08T5678919",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5391200f9f3b.html",
       "year": 2026,
@@ -4266,17 +4101,6 @@
     },
     {
       "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF05T5680627",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/ee081d226d50.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 60300.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
       "vin": "WBX73EF01T5679250",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/c5cac6c73d62.html",
       "year": 2026,
@@ -4284,28 +4108,6 @@
       "model": "X1",
       "condition": "new",
       "price": 57150.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF00T5680678",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5f65f5422df8.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 60300.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF05T5680577",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/50595acca2e7.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 60300.0,
       "price_currency": "CAD"
     },
     {
@@ -4354,17 +4156,6 @@
     },
     {
       "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF03T5703807",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/94339af02e80.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 63300.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
       "vin": "WBX73EF04T5710619",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5f1d952e6405.html",
       "year": 2026,
@@ -4394,17 +4185,6 @@
       "model": "X1",
       "condition": "new",
       "price": 67700.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 M35i xDrive",
-      "vin": "WBX13EF01T5721499",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/97676ed74a7f.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 66600.0,
       "price_currency": "CAD"
     },
     {
@@ -4453,17 +4233,6 @@
     },
     {
       "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF03T5650641",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/23b91580057f.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 52200.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
       "vin": "WBX73EF07T5596325",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/ebbdc4ef873f.html",
       "year": 2026,
@@ -4482,17 +4251,6 @@
       "model": "X1",
       "condition": "new",
       "price": 52200.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF08T5518717",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/f2bf8b0c4f50.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 60400.0,
       "price_currency": "CAD"
     },
     {
@@ -4563,17 +4321,6 @@
     },
     {
       "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF08T5633107",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/e430cface8b1.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 58050.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
       "vin": "WBX73EF05T5643819",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/72f30ea84cd6.html",
       "year": 2026,
@@ -4592,28 +4339,6 @@
       "model": "X1",
       "condition": "new",
       "price": 53212.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X1 xDrive28i",
-      "vin": "WBX73EF05T5671488",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/db99917e8d51.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "new",
-      "price": 55800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X2 xDrive28i",
-      "vin": "WBX63GM09T5560033",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2c56c8dd8d0f.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X2",
-      "condition": "new",
-      "price": 54112.0,
       "price_currency": "CAD"
     },
     {
@@ -4684,17 +4409,6 @@
     },
     {
       "name": "2026 BMW X2 xDrive28i",
-      "vin": "WBX63GM06T5631690",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/13de3c8ac9ed.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X2",
-      "condition": "new",
-      "price": 56400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X2 xDrive28i",
       "vin": "WBX63GM01T5651412",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/f35b6d64d5cd.html",
       "year": 2026,
@@ -4735,17 +4449,6 @@
       "model": "X2",
       "condition": "new",
       "price": 63100.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X2 M35i xDrive",
-      "vin": "WBX83GM08T5658088",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/fb7e7524c78f.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X2",
-      "condition": "new",
-      "price": 70950.0,
       "price_currency": "CAD"
     },
     {
@@ -4794,6 +4497,17 @@
     },
     {
       "name": "2026 BMW X2 xDrive28i",
+      "vin": "WBX63GM06T5692084",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/b780440adb3f.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X2",
+      "condition": "new",
+      "price": 56400.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X2 xDrive28i",
       "vin": "WBX63GM02T5692020",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/4b4a25543d96.html",
       "year": 2026,
@@ -4801,28 +4515,6 @@
       "model": "X2",
       "condition": "new",
       "price": 62600.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X2 xDrive28i",
-      "vin": "WBX63GM01T5719885",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/3f968d5eff3a.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X2",
-      "condition": "new",
-      "price": 60300.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X2 xDrive28i",
-      "vin": "WBX63GM08T5722900",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/38464be80ee9.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X2",
-      "condition": "new",
-      "price": 60300.0,
       "price_currency": "CAD"
     },
     {
@@ -4837,25 +4529,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X2 xDrive28i",
-      "vin": "WBX63GM01T5722706",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/13707899f0e7.html",
+      "name": "2026 BMW X2 M35i xDrive",
+      "vin": "WBX83GM02T5547648",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/1306763c6dfe.html",
       "year": 2026,
       "make": "BMW",
       "model": "X2",
       "condition": "new",
-      "price": 62450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP02TN420434",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/b81ab5c2d5e3.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 68450.0,
+      "price": 56912.0,
       "price_currency": "CAD"
     },
     {
@@ -4870,17 +4551,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP04TN422993",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/b436ed7ba5e1.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 62200.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW X3 xDrive 30 M Sport",
       "vin": "WBX57GP00TN420870",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/04152f74906d.html",
@@ -4889,17 +4559,6 @@
       "model": "X3",
       "condition": "new",
       "price": 72950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP02TN424886",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/64590778b07a.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 68450.0,
       "price_currency": "CAD"
     },
     {
@@ -5036,28 +4695,6 @@
     },
     {
       "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP07TN426942",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6ab8be6cbadf.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 68450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP02TN426752",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/7738e2085b76.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 68450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
       "vin": "WBX57GP03TN426971",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/4f8120646712.html",
       "year": 2026,
@@ -5156,17 +4793,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X3 xDrive 30 M Sport",
-      "vin": "WBX57GP03TN445956",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/50e5ce82428b.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 72800.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW X3 30 xDrive",
       "vin": "WBX57GP05TN451760",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/d4b05d933005.html",
@@ -5212,17 +4838,6 @@
     },
     {
       "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP0XTN450779",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6864c09a45fe.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 72550.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
       "vin": "WBX57GP07TN451873",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/c914f7f46f56.html",
       "year": 2026,
@@ -5255,17 +4870,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X3 M50",
-      "vin": "5UX73GP08T9604186",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/062dfe0314fa.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 90150.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW X3 30 xDrive",
       "vin": "WBX57GP04TN451989",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/7506f7c4363f.html",
@@ -5289,39 +4893,6 @@
     },
     {
       "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP07TN455843",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/73ef39ee5ec6.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 68700.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP06TN453680",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/30e2c3ad5488.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 73450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP06TN453467",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5c20333e609c.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 73450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
       "vin": "WBX57GP03TN453863",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/82f19a72b1c6.html",
       "year": 2026,
@@ -5329,17 +4900,6 @@
       "model": "X3",
       "condition": "new",
       "price": 68450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP05TN455808",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/3595be81b928.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 69700.0,
       "price_currency": "CAD"
     },
     {
@@ -5388,17 +4948,6 @@
     },
     {
       "name": "2026 BMW X3 M50",
-      "vin": "5UX73GP01T9619337",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/a57672882b75.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "new",
-      "price": 86150.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X3 M50",
       "vin": "5UX73GP0XT9618560",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/9a3e43b4983f.html",
       "year": 2026,
@@ -5432,13 +4981,244 @@
     },
     {
       "name": "2026 BMW X3 30 xDrive",
-      "vin": "WBX57GP00TN456039",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5575b713c547.html",
+      "vin": "WBX57GP06TN459382",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/07d31e9281d3.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP0XTN459045",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2c6521851d76.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 M50",
+      "vin": "5UX73GP01T9478625",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/b72d803a6983.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 91300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP07TN459438",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2918af0ce519.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP0XTN459837",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2d9ab830cc19.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 73150.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP01TN460178",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/789082e70e31.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP03TN459176",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/fafceb254dea.html",
       "year": 2026,
       "make": "BMW",
       "model": "X3",
       "condition": "new",
       "price": 67550.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP03TN459646",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/42b14b37d23d.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 69200.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP05TN459762",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/c5aaf7ca9ea4.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP03TN459145",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/95899edce246.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 63200.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP03TN459162",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6a8af48a61c6.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP07TN460900",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/0bcdd49d8e97.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP03TN461672",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/d121a9c4d20b.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 67550.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP07TN460590",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/97b97e4ba40b.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP08TN460839",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/662bcafed3da.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP05TN459180",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/73b6ea9e86a8.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP08TN459352",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/8b7d6a84ce38.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 69200.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP00TN460205",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/d92b545cec56.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 63200.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 M50",
+      "vin": "5UX73GP0XT9651364",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/937f432643cb.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 92550.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP03TN458657",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/fbb5d3df164e.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 73450.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP04TN460580",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/0286f13f5cdb.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW X3 30 xDrive",
+      "vin": "WBX57GP05TN460586",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/f2a4631e1699.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "new",
+      "price": 62300.0,
       "price_currency": "CAD"
     },
     {
@@ -5465,17 +5245,6 @@
     },
     {
       "name": "2026 BMW X5 M Competition",
-      "vin": "5YM13ET05T9437522",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/8aa2a2538c44.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X5",
-      "condition": "new",
-      "price": 169200.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X5 M Competition",
       "vin": "5YM13ET06T9551366",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/aaf03b420c7b.html",
       "year": 2026,
@@ -5483,17 +5252,6 @@
       "model": "X5",
       "condition": "new",
       "price": 163900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X5 xDrive40i",
-      "vin": "5UX23EU08T9355097",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/b34047ed3d13.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X5",
-      "condition": "new",
-      "price": 98400.0,
       "price_currency": "CAD"
     },
     {
@@ -5530,17 +5288,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X6 M Competition",
-      "vin": "5YM23ET01T9111236",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/993368155abc.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X6",
-      "condition": "new",
-      "price": 142412.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 BMW X6 xDrive40i",
       "vin": "5UX33EX09T9418711",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/e8cffa9a418f.html",
@@ -5549,17 +5296,6 @@
       "model": "X6",
       "condition": "new",
       "price": 117400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 BMW X6 xDrive40i",
-      "vin": "5UX33EX04T9428174",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/14f7b31bfee8.html",
-      "year": 2026,
-      "make": "BMW",
-      "model": "X6",
-      "condition": "new",
-      "price": 106900.0,
       "price_currency": "CAD"
     },
     {
@@ -5640,14 +5376,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 BMW 4 Series Convertible 430i xDrive Cabriolet",
-      "vin": "WBA53DB01VCY75477",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/adb4e4a32e9d.html",
+      "name": "2027 BMW 2 Series Gran Coupe 228 xDrive",
+      "vin": "WBA23GG08V7W89165",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/39a93db82291.html",
       "year": 2027,
       "make": "BMW",
-      "model": "4 Series",
+      "model": "2 Series",
       "condition": "new",
-      "price": 80550.0,
+      "price": 50900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW 2 Series Gran Coupe 228 xDrive",
+      "vin": "WBA23GG08V7W91594",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/8e42ca2529ba.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "2 Series",
+      "condition": "new",
+      "price": 50900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW 2 Series Gran Coupe 228 xDrive",
+      "vin": "WBA23GG05V7W90466",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/40880150d559.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "2 Series",
+      "condition": "new",
+      "price": 50900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW 2 Series Gran Coupe 228 xDrive",
+      "vin": "WBA23GG09V7W89112",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/f36f3417dcc9.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "2 Series",
+      "condition": "new",
+      "price": 50900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW 2 Series Gran Coupe 228 xDrive",
+      "vin": "WBA23GG03V7W86822",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/5aa1eec448b3.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "2 Series",
+      "condition": "new",
+      "price": 50900.0,
       "price_currency": "CAD"
     },
     {
@@ -5681,17 +5461,6 @@
       "model": "4 Series",
       "condition": "new",
       "price": 89100.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 BMW 4 Series Coupe 430i xDrive Coupe",
-      "vin": "WBA63DA06VCY68823",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/fb9a26b8d309.html",
-      "year": 2027,
-      "make": "BMW",
-      "model": "4 Series",
-      "condition": "new",
-      "price": 70150.0,
       "price_currency": "CAD"
     },
     {
@@ -5805,6 +5574,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 BMW 5 Series Sedan 550e xDrive Sedan",
+      "vin": "WBA13FK08VCZ10610",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/3a8076c07d41.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "5 Series",
+      "condition": "new",
+      "price": 98200.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 BMW i5 Sedan xDrive40",
       "vin": "WBY33HG02VCY73133",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/d27e9280e4b7.html",
@@ -5835,17 +5615,6 @@
       "model": "M2 Coupe",
       "condition": "new",
       "price": 122002.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 BMW M2 xDrive",
-      "vin": "3MF43DM06V8G94309",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6882fa465564.html",
-      "year": 2027,
-      "make": "BMW",
-      "model": "M2 xDrive",
-      "condition": "new",
-      "price": 97450.0,
       "price_currency": "CAD"
     },
     {
@@ -5890,17 +5659,6 @@
       "model": "M5 Sedan Sedan",
       "condition": "new",
       "price": 148400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 BMW M5 Sedan Sedan",
-      "vin": "WBS83FK02VCY49829",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/1e7b0752f506.html",
-      "year": 2027,
-      "make": "BMW",
-      "model": "M5 Sedan Sedan",
-      "condition": "new",
-      "price": 158400.0,
       "price_currency": "CAD"
     },
     {
@@ -6488,17 +6246,6 @@
     },
     {
       "name": "2027 BMW X5 40 xDrive",
-      "vin": "5UX63JF0XV9629104",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/e5c2ebb85391.html",
-      "year": 2027,
-      "make": "BMW",
-      "model": "X5",
-      "condition": "new",
-      "price": 116150.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 BMW X5 40 xDrive",
       "vin": "5UX63JF05V9628233",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/fd834aad82c6.html",
       "year": 2027,
@@ -6528,17 +6275,6 @@
       "model": "X5",
       "condition": "new",
       "price": 112500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 BMW X5 40 xDrive",
-      "vin": "5UX63JF06V9625907",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/1f5cd3095d3f.html",
-      "year": 2027,
-      "make": "BMW",
-      "model": "X5",
-      "condition": "new",
-      "price": 113250.0,
       "price_currency": "CAD"
     },
     {
@@ -6586,6 +6322,94 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF00V9624395",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/c9d5649d3ebc.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 111500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF06V9633277",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/51a3a05159eb.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 111750.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF08V9626136",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2a36e5fa654f.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 116500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF06V9640407",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/8698482b5865.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 112500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF03V9625783",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/0d6a3bdf8ee0.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 115750.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF03V9650747",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/46c5cc5669d6.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 111000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF06V9650791",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/e313303446fb.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 111000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 BMW X5 40 xDrive",
+      "vin": "5UX63JF05V9631410",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/ed56df32d44a.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "new",
+      "price": 115500.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 BMW X6 M Competition",
       "vin": "5YM23ET04V9553494",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/71a032359c29.html",
@@ -6620,13 +6444,13 @@
     },
     {
       "name": "2027 BMW X6 xDrive40i",
-      "vin": "5UX33EX07V9575883",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/ad2803b6ade1.html",
+      "vin": "5UX33EX07V9491935",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/6fd38f5e3a31.html",
       "year": 2027,
       "make": "BMW",
       "model": "X6",
       "condition": "new",
-      "price": 111300.0,
+      "price": 115700.0,
       "price_currency": "CAD"
     },
     {
@@ -6740,6 +6564,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 BMW X6 M60i",
+      "vin": "5UX43EX09V9633951",
+      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/786ea1ab424a.html",
+      "year": 2027,
+      "make": "BMW",
+      "model": "X6",
+      "condition": "new",
+      "price": 131400.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 BMW X7 xDrive40i",
       "vin": "5UX23EM07V9469837",
       "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/0924461d237e.html",
@@ -6781,17 +6616,6 @@
       "model": "X7",
       "condition": "new",
       "price": 131900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 BMW X7 xDrive40i",
-      "vin": "5UX23EM04V9472954",
-      "url": "https://willyml1979-dotcom.github.io/brian-jessel-bmw-mirror/new/2827bcb58969.html",
-      "year": 2027,
-      "make": "BMW",
-      "model": "X7",
-      "condition": "new",
-      "price": 141050.0,
       "price_currency": "CAD"
     },
     {
